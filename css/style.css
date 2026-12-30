@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap');
+:root{--ink:#202a3b;--muted:#8a94a6;--line:#edf0f5;--purple:#6758e8;--bg:#f6f7fb}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'DM Sans',Arial,sans-serif}
+button,input,select{font:inherit}
+.app-shell{max-width:1120px;margin:0 auto;padding:28px 42px 22px}
+.topbar{height:54px;display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font:800 20px Manrope,sans-serif;letter-spacing:-.7px}
+.brand-mark{display:grid;place-items:center;width:32px;height:32px;border-radius:10px;background:#6c5ce7;color:white;font-size:19px}
+.brand-light{color:#7e72e9}.date-label{font-size:10px;letter-spacing:1.7px;color:#a0a8b7;font-weight:700}
+.avatar{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:#e8e5ff;color:#6557dc;font-weight:700}
+.welcome{display:flex;align-items:center;justify-content:space-between;padding:42px 0 30px}
+.eyebrow{font-size:10px;letter-spacing:1.6px;color:#9aa3b3;font-weight:700;margin:0 0 9px}
+h1,h2,h3,p{margin-top:0}h1{font:800 36px Manrope,sans-serif;letter-spacing:-1.5px;margin:0 0 8px}h1 span{color:var(--purple)}
+.subtitle{color:#8993a4;font-size:13px;margin:0}
+.summary-card{display:flex;align-items:center;gap:13px;background:white;padding:15px 20px;border:1px solid var(--line);border-radius:14px;box-shadow:0 5px 20px #29344d08}
+.summary-icon{width:36px;height:36px;border-radius:11px;background:#f0eeff;color:var(--purple);display:grid;place-items:center;font-size:20px}
+.summary-card strong{display:block;font:800 20px Manrope}.summary-card small{display:block;color:#9aa3b3;font-size:9px;letter-spacing:1px;margin-top:2px}
+.task-panel{background:white;border:1px solid var(--line);border-radius:16px;padding:23px 25px 25px;box-shadow:0 8px 28px #29344d06}
+.section-heading{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}
+h2{font:700 19px Manrope;margin:0;letter-spacing:-.4px}.plus-badge{width:31px;height:31px;border-radius:9px;background:#f0eeff;color:var(--purple);display:grid;place-items:center;font-size:19px}
+.task-form{display:grid;grid-template-columns:2fr 1.1fr 1fr auto;gap:12px;align-items:end}
+.field{display:flex;flex-direction:column;gap:8px;min-width:0}.field>span{font-size:11px;font-weight:700;color:#687386}
+.field input,.field select{height:43px;border:1px solid #e8ebf1;border-radius:9px;padding:0 12px;background:#fff;color:#566174;outline:none;font-size:12px;width:100%}
+.field input:focus,.field select:focus{border-color:#9d94f4}
+.add-button{height:43px;border:0;border-radius:9px;padding:0 17px;background:var(--purple);color:white;font-size:12px;font-weight:700;white-space:nowrap}
+.tasks-section{margin-top:34px}.tasks-title-row{display:flex;justify-content:space-between;align-items:end;margin-bottom:16px}
+.count{font:600 11px 'DM Sans';color:#8b82ed;background:#f0eeff;border-radius:20px;padding:4px 8px;vertical-align:middle;margin-left:5px}
+.filters{display:flex;gap:5px;background:#eceef4;padding:4px;border-radius:9px}
+.filter{border:0;background:transparent;color:#858fa0;padding:7px 12px;border-radius:7px;font-size:11px;font-weight:600}
+.filter.active{background:white;color:#5d50d6;box-shadow:0 2px 5px #202a3b0c}.filter span{margin-left:3px}
+.task-list{display:flex;flex-direction:column;gap:9px}
+.task-item{display:grid;grid-template-columns:22px minmax(190px,1fr) 82px 125px 112px;gap:14px;align-items:center;background:white;border:1px solid var(--line);border-radius:12px;padding:15px 17px;min-height:76px}
+.task-check{display:flex;align-items:center;cursor:pointer}.task-check input{position:absolute;opacity:0}.task-check span{width:18px;height:18px;border:1.5px solid #d8dce6;border-radius:6px;display:block}
+.task-check input:checked+span{background:var(--purple);border-color:var(--purple);position:relative}.task-check input:checked+span:after{content:'✓';color:white;font-size:12px;position:absolute;left:3px;top:0}
+.task-main h3{font-size:13px;font-weight:700;margin:0 0 4px}.task-main p{font-size:10px;color:#9aa3b3;margin:0}
+.completed .task-main h3,.completed .task-main p{text-decoration:line-through;color:#aab1bd}
+.priority{font-size:10px;font-weight:700;padding:6px 9px;border-radius:6px;text-align:center;width:max-content;min-width:58px}
+.priority.low{background:#e9f8f0;color:#23945b}.priority.medium{background:#fff5df;color:#c58a18}.priority.high{background:#ffeded;color:#d95757}
+.due-date{font-size:10px;color:#8993a4;white-space:nowrap}
+.actions{display:flex;gap:5px}.actions button{border:1px solid #e9ebf1;background:white;border-radius:6px;padding:6px 9px;font-size:10px;color:#6e7788}.actions .delete{color:#d65d65}
+.footnote{font-size:10px;color:#a0a8b5;margin:15px 2px 0}.footnote span{padding:0 5px;color:#c5c9d2}
+footer{text-align:center;color:#a7afbd;font-size:10px;padding:28px 0 4px}footer span{color:var(--purple)}
+@media(max-width:760px){.app-shell{padding:18px 16px}.date-label{display:none}.welcome{padding:30px 0 22px;align-items:flex-start;gap:15px}h1{font-size:29px}.summary-card{padding:10px}.summary-icon{display:none}.summary-card strong{font-size:17px}.summary-card small{font-size:8px}.task-panel{padding:19px 16px}.task-form{grid-template-columns:1fr;gap:13px}.field input,.field select,.add-button{height:44px}.tasks-title-row{align-items:flex-start;flex-direction:column;gap:14px}.filters{width:100%;justify-content:space-between}.filter{flex:1}.task-item{grid-template-columns:20px minmax(0,1fr) auto;gap:10px;padding:13px 12px}.task-main{grid-column:2;grid-row:1}.priority{grid-column:3;grid-row:1}.due-date{grid-column:2;grid-row:2}.actions{grid-column:3;grid-row:2}.task-main p{max-width:220px;line-height:1.4}.footnote{line-height:1.6}}
+@media(max-width:380px){.app-shell{padding-left:12px;padding-right:12px}.welcome{flex-direction:column}.summary-card{align-self:flex-start}.task-item{gap:8px}.actions button{padding:5px 7px}.task-main p{font-size:9px}}
