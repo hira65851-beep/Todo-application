@@ -38,7 +38,11 @@ git commit -m "Make todo layout responsive"
 Create a **public** repository named `todo-application`, then run:
 ```bash
 git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/todo-application.git
+git remote add origin https://github.com/hira65851-beep/todo-application.git
 git push -u origin main
 ```
-Replace `YOUR-USERNAME` with your GitHub username.
+Replace `hira65851-beep` with your GitHub username.
+## Technologies Used
+- HTML5
+- CSS3
+- Git and GitHub
